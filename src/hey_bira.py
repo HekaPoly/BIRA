@@ -16,7 +16,7 @@ class HeyBira():
 
     def detect_keyword():
         """
-            Fonction qui appelle le model AI  
+            Fonction qui appelle le model AI pour detecter le mot cle "HeyBira"  
         """
         raise NotImplementedError
 
