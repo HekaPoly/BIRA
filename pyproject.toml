@@ -19,7 +19,9 @@ scipy = "1.8.0"
 torch = { path = "./wheels/torch-2.3.0-cp310-cp310-linux_aarch64.whl" }
 torchvision = { path = "./wheels/torchvision-0.18.0a0+6043bc2-cp310-cp310-linux_aarch64.whl" }
 ultralytics = "8.2.82"
-
+sounddevice = "0.5.3"
+onnxruntime = "1.32.0"
+torchaudio = "2.11.1"
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
